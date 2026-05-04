@@ -1,0 +1,68 @@
+﻿$S-  -- Synonym translation OFF
+-- ----------------------------------------------------------------
+-- Data Listing    Date : 03 Apr 2026 21:58
+
+ONERROR GOLABEL /ERROR3
+
+INPUT BEGIN
+NEW SITE /LTPL-COOR
+
+NEW ZONE /LTPL-COOR-PLANT-LT
+
+NEW EQUIPMENT /LTPL-COOR-PLANT-LT-ORI
+BUIL false
+DSCO unset
+PTSP unset
+INSC unset
+
+NEW DISH /E10000000N10000000U48500
+POS E 10000000mm N 10000000mm U 48500mm
+DIAM 1000mm
+HEIG 500mm
+RADI 250mm
+
+END
+NEW DISH /E10745695N10600000U48500
+POS E 10745695mm N 10600000mm U 48500mm
+DIAM 1000mm
+HEIG 500mm
+RADI 250mm
+
+END
+NEW DISH
+POS E 10906736.6mm N 10876771.63mm U 48500mm
+DIAM 1000mm
+HEIG 500mm
+RADI 250mm
+
+END
+END
+NEW EQUIPMENT /LTPL-COOR-VN2000-LT-ORI
+BUIL false
+DSCO unset
+PTSP unset
+INSC unset
+
+NEW DISH /E418384563N1177578580U0
+POS E 418384563mm N 1177578580mm U 0mm
+DIAM 1000mm
+HEIG 500mm
+RADI 250mm
+
+END
+END
+END
+END
+INPUT END  SITE /LTPL-COOR
+INPUT FINISH
+-- Switch synonyms back on if an error occurs.
+LABEL /ERROR3
+handle ANY
+$S+
+RETURN ERROR
+endhandle
+
+-- End Data Listing    Date : 03 Apr 2026 21:58
+$S+  -- Synonym translation ON
+-- ----------------------------------------------------------------
+
